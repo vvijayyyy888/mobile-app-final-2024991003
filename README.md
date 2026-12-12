@@ -4,7 +4,7 @@ A recipe app built with Flutter for the Mobile App Design (Flutter) final projec
 
 - **Name:** Vijay Kumar Gurung
 - **Student ID:** 2024991003
-- **Flutter version:** Flutter 3.50.3
+- **Flutter version:** Flutter 3.50.3 • channel stable • https://github.com/flutter/flutter.git
 
 ## How to run
 
@@ -24,9 +24,9 @@ The app needs an internet connection, because the recipes come from TheMealDB.
 
 ## Screenshots
 
-| Home | Meal detail | Favorites |
-|------|-------------|-----------|
-| ![Home](screenshots/home.png) | ![Detail](screenshots/detail.png) | ![Favorites](screenshots/favorites.png) |
+| Home | Search | Meal detail | Favorites |
+|------|--------|-------------|-----------|
+| ![Home](screenshots/home.png) | ![Search](screenshots/search.png) | ![Detail](screenshots/detail.png) | ![Favorites](screenshots/favorites.png) |
 
 ## Features
 
