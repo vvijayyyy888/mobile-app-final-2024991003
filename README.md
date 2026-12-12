@@ -11,8 +11,8 @@ A recipe app built with Flutter for the Mobile App Design (Flutter) final projec
 1. Install Flutter and start an Android emulator or iOS simulator.
 2. Clone this repository:
    ```
-   git clone https://github.com/<username>/mobile-app-final-<student ID>.git
-   cd mobile-app-final-<student ID>
+   git clone https://github.com/vvijayyyy888/mobile-app-final-2024991003.git
+   cd mobile-app-final-2024991003
    ```
 3. Get the packages and run the app:
    ```
